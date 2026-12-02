@@ -10,7 +10,7 @@ chrome.runtime.onMessage.addListener(function(message, sender, sendResponse) {
     console.log("KAVACH BACKGROUND RECEIVED SCAN:", message.url);
     console.log("Sending scan request to backend...");
 
-    fetch("http://127.0.0.1:8000/api/scan", {
+    fetch("https://kavach-vfq5.onrender.com/api/scan", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
